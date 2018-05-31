@@ -8,7 +8,7 @@
      `maven { url 'https://jitpack.io' }`
 - in application level *build.gradle* add the *BanglaTextView* dependency
  
-     `implementation 'com.github.noman404:BanglaTextView:1.0.4'`
+     `implementation 'com.github.noman404:BanglaTextView:[LATEST_VERSION]'`
 
 ## **Usage**
 
