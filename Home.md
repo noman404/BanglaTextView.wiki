@@ -1,3 +1,7 @@
+## BanglaTextView | Bangla Utils [![](https://jitpack.io/v/noman404/BanglaTextView.svg)](https://jitpack.io/#noman404/BanglaTextView) [![Android Arsenal]( https://img.shields.io/badge/Android%20Arsenal-BanglaTextView-green.svg?style=flat )]( https://android-arsenal.com/details/1/6963) [![Build Status](https://travis-ci.org/noman404/BanglaTextView.svg?branch=master)](https://travis-ci.org/noman404/BanglaTextView) [![API](https://img.shields.io/badge/API-17%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=17)
+
+It’s a tribute to the Bangla Language. It can convert some certain types of English patterns into Bengali format, for now i.e. Any Numbers, Date, Ordinal Indicator, Month, Year, Distance, Weight, Amounts. and many more. It also has an Android TextView that can convert the supported patterns directly.
+
 ## **Preview**
 ![Sample](https://github.com/noman404/BanglaTextView/blob/master/snap/sample.png?raw=true)
 
@@ -28,7 +32,7 @@ From Java
     
 Direct Process 
 
-_You can use your own `Textview` and use `ToBN` converter to do your own conversion._ `ToBN.getInstance()` provide the direct access of it's underhood methods to achieve more complex processing/conversion. [Please have a look @Sample](https://github.com/noman404/BanglaTextView/tree/master/sample-app).
+_You can use your own `Textview` and use `ToBN` converter to do your own conversion._ `ToBN.getInstance()` provide the direct access of it's underhood methods to achieve more complex processing/conversion. [Example](https://github.com/noman404/BanglaTextView/tree/master/sample-app).
 
 ## **Supported Conversions**
 
@@ -54,4 +58,4 @@ _You can use your own `Textview` and use `ToBN` converter to do your own convers
 |Distance|DISTANCE | String getDistance(String distanceWithUnit) |২১ কিলোমিটার|
 |Weight|WEIGHT|String getWeight(String weightWithUnit)|২.৫ কেজি|
 
-## **Have a look @Sample project to explore more.**
+[**Have a look @Sample project to explore more.**](https://github.com/noman404/BanglaTextView/tree/master/sample-app)
